@@ -1,0 +1,296 @@
+R version 4.5.1 (2025-06-13 ucrt) -- "Great Square Root"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+Platform: x86_64-w64-mingw32/x64
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+[Previously saved workspace restored]
+
+> mpg <- read.csv("C:\\Users\\UOD Student\\Downloads\\mpg_sample.csv")
+> View(mpg)
+> # View the first few rows of the dataset
+> head(mpg_data)
+Error: object 'mpg_data' not found
+> 
+> # Check the dimensions (rows and columns)
+> dim(mpg_data)
+Error: object 'mpg_data' not found
+> 
+> # Get a summary of the dataset
+> summary(mpg_data)
+Error: object 'mpg_data' not found
+> head(mpg_data)
+Error: object 'mpg_data' not found
+> # Load the necessary library
+> library(tidyverse)
+Error in library(tidyverse) : there is no package called ‘tidyverse’
+> 
+> # Read the CSV file
+> mpg_data <- read.csv("C:\\Users\\UOD Student\\Downloads\\mpg_sample.csv")
+> 
+> # Check if the data was loaded correctly
+> head(mpg_data)
+  manufacturer   model displ year cyl  trans drv cty hwy fl      class
+1         audi      a4   1.8 1999   4   auto   f  18  29  p    compact
+2         audi      a6   2.8 2008   6 manual   f  15  26  p    midsize
+3         ford    f150   4.6 2008   8   auto   r  14  20  r     pickup
+4       toyota corolla   1.8 2008   4 manual   f  28  37  r    compact
+5        honda   civic   1.6 1999   4   auto   f  32  38  p subcompact
+6    chevrolet  impala   3.5 2008   6   auto   r  18  28  r    midsize
+> # View the first few rows of the dataset
+> head(mpg_data)
+  manufacturer   model displ year cyl  trans drv cty hwy fl      class
+1         audi      a4   1.8 1999   4   auto   f  18  29  p    compact
+2         audi      a6   2.8 2008   6 manual   f  15  26  p    midsize
+3         ford    f150   4.6 2008   8   auto   r  14  20  r     pickup
+4       toyota corolla   1.8 2008   4 manual   f  28  37  r    compact
+5        honda   civic   1.6 1999   4   auto   f  32  38  p subcompact
+6    chevrolet  impala   3.5 2008   6   auto   r  18  28  r    midsize
+> 
+> # Get the dimensions (rows and columns)
+> dim(mpg_data)
+[1] 10 11
+> 
+> # Get a summary of the dataset
+> summary(mpg_data)
+ manufacturer          model               displ            year     
+ Length:10          Length:10          Min.   :1.400   Min.   :1999  
+ Class :character   Class :character   1st Qu.:1.800   1st Qu.:2008  
+ Mode  :character   Mode  :character   Median :2.000   Median :2008  
+                                       Mean   :2.400   Mean   :2006  
+                                       3rd Qu.:2.725   3rd Qu.:2008  
+                                       Max.   :4.600   Max.   :2008  
+      cyl         trans               drv                 cty      
+ Min.   :4.0   Length:10          Length:10          Min.   :14.0  
+ 1st Qu.:4.0   Class :character   Class :character   1st Qu.:18.0  
+ Median :4.0   Mode  :character   Mode  :character   Median :23.5  
+ Mean   :4.8                                         Mean   :22.8  
+ 3rd Qu.:5.5                                         3rd Qu.:27.5  
+ Max.   :8.0                                         Max.   :32.0  
+      hwy             fl               class          
+ Min.   :20.00   Length:10          Length:10         
+ 1st Qu.:28.25   Class :character   Class :character  
+ Median :32.00   Mode  :character   Mode  :character  
+ Mean   :31.90                                        
+ 3rd Qu.:36.75                                        
+ Max.   :41.00                                        
+> # Create a scatterplot
+> ggplot(data = mpg_data) + 
++   geom_point(mapping = aes(x = displ, y = hwy))
+Error in ggplot(data = mpg_data) : could not find function "ggplot"
+> library(tidyverse)
+Error in library(tidyverse) : there is no package called ‘tidyverse’
+> install.packages("tidyverse")
+Installing package into ‘C:/Users/UOD Student/AppData/Local/R/win-library/4.5’
+(as ‘lib’ is unspecified)
+--- Please select a CRAN mirror for use in this session ---
+also installing the dependencies ‘fastmap’, ‘sys’, ‘bit’, ‘ps’, ‘sass’, ‘digest’, ‘cachem’, ‘farver’, ‘labeling’, ‘RColorBrewer’, ‘viridisLite’, ‘rappdirs’, ‘askpass’, ‘base64enc’, ‘bit64’, ‘processx’, ‘evaluate’, ‘highr’, ‘xfun’, ‘yaml’, ‘bslib’, ‘fontawesome’, ‘htmltools’, ‘jquerylib’, ‘tinytex’, ‘backports’, ‘generics’, ‘memoise’, ‘blob’, ‘DBI’, ‘tidyselect’, ‘withr’, ‘data.table’, ‘gtable’, ‘isoband’, ‘S7’, ‘scales’, ‘gargle’, ‘uuid’, ‘curl’, ‘ids’, ‘rematch2’, ‘mime’, ‘openssl’, ‘timechange’, ‘systemfonts’, ‘textshaping’, ‘clipr’, ‘vroom’, ‘tzdb’, ‘callr’, ‘fs’, ‘knitr’, ‘rmarkdown’, ‘selectr’, ‘stringi’, ‘broom’, ‘conflicted’, ‘dbplyr’, ‘dplyr’, ‘dtplyr’, ‘forcats’, ‘ggplot2’, ‘googledrive’, ‘googlesheets4’, ‘haven’, ‘httr’, ‘jsonlite’, ‘lubridate’, ‘modelr’, ‘purrr’, ‘ragg’, ‘readr’, ‘reprex’, ‘rstudioapi’, ‘rvest’, ‘stringr’, ‘tidyr’, ‘xml2’
+
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/fastmap_1.2.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/sys_3.4.3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/bit_4.6.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/ps_1.9.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/sass_0.4.10.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/digest_0.6.37.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/cachem_1.1.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/farver_2.1.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/labeling_0.4.3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/RColorBrewer_1.1-3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/viridisLite_0.4.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/rappdirs_0.3.3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/askpass_1.2.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/base64enc_0.1-3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/bit64_4.6.0-1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/processx_3.8.6.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/evaluate_1.0.5.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/highr_0.11.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/xfun_0.53.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/yaml_2.3.10.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/bslib_0.9.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/fontawesome_0.5.3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/htmltools_0.5.8.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/jquerylib_0.1.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/tinytex_0.57.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/backports_1.5.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/generics_0.1.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/memoise_2.0.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/blob_1.2.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/DBI_1.2.3.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/tidyselect_1.2.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/withr_3.0.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/data.table_1.17.8.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/gtable_0.3.6.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/isoband_0.2.7.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/S7_0.2.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/scales_1.4.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/gargle_1.6.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/uuid_1.2-1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/curl_7.0.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/ids_1.0.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/rematch2_2.1.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/mime_0.13.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/openssl_2.3.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/timechange_0.3.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/systemfonts_1.3.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/textshaping_1.0.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/clipr_0.8.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/vroom_1.6.6.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/tzdb_0.5.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/callr_3.7.6.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/fs_1.6.6.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/knitr_1.50.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/rmarkdown_2.30.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/selectr_0.4-2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/stringi_1.8.7.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/broom_1.0.10.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/conflicted_1.2.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/dbplyr_2.5.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/dplyr_1.1.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/dtplyr_1.3.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/forcats_1.0.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/ggplot2_4.0.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/googledrive_2.1.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/googlesheets4_1.1.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/haven_2.5.5.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/httr_1.4.7.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/jsonlite_2.0.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/lubridate_1.9.4.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/modelr_0.1.11.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/purrr_1.1.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/ragg_1.5.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/readr_2.1.5.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/reprex_2.1.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/rstudioapi_0.17.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/rvest_1.0.5.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/stringr_1.5.2.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/tidyr_1.3.1.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/xml2_1.4.0.zip'
+trying URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/tidyverse_2.0.0.zip'
+Warning in download.packages(pkgs, destdir = tmpd, available = available,  :
+  download of package ‘stringi’ failed
+package ‘fastmap’ successfully unpacked and MD5 sums checked
+package ‘sys’ successfully unpacked and MD5 sums checked
+package ‘bit’ successfully unpacked and MD5 sums checked
+package ‘ps’ successfully unpacked and MD5 sums checked
+package ‘sass’ successfully unpacked and MD5 sums checked
+package ‘digest’ successfully unpacked and MD5 sums checked
+package ‘cachem’ successfully unpacked and MD5 sums checked
+package ‘farver’ successfully unpacked and MD5 sums checked
+package ‘labeling’ successfully unpacked and MD5 sums checked
+package ‘RColorBrewer’ successfully unpacked and MD5 sums checked
+package ‘viridisLite’ successfully unpacked and MD5 sums checked
+package ‘rappdirs’ successfully unpacked and MD5 sums checked
+package ‘askpass’ successfully unpacked and MD5 sums checked
+package ‘base64enc’ successfully unpacked and MD5 sums checked
+package ‘bit64’ successfully unpacked and MD5 sums checked
+package ‘processx’ successfully unpacked and MD5 sums checked
+package ‘evaluate’ successfully unpacked and MD5 sums checked
+package ‘highr’ successfully unpacked and MD5 sums checked
+package ‘xfun’ successfully unpacked and MD5 sums checked
+package ‘yaml’ successfully unpacked and MD5 sums checked
+package ‘bslib’ successfully unpacked and MD5 sums checked
+package ‘fontawesome’ successfully unpacked and MD5 sums checked
+package ‘htmltools’ successfully unpacked and MD5 sums checked
+package ‘jquerylib’ successfully unpacked and MD5 sums checked
+package ‘tinytex’ successfully unpacked and MD5 sums checked
+package ‘backports’ successfully unpacked and MD5 sums checked
+package ‘generics’ successfully unpacked and MD5 sums checked
+package ‘memoise’ successfully unpacked and MD5 sums checked
+package ‘blob’ successfully unpacked and MD5 sums checked
+package ‘DBI’ successfully unpacked and MD5 sums checked
+package ‘tidyselect’ successfully unpacked and MD5 sums checked
+package ‘withr’ successfully unpacked and MD5 sums checked
+package ‘data.table’ successfully unpacked and MD5 sums checked
+package ‘gtable’ successfully unpacked and MD5 sums checked
+package ‘isoband’ successfully unpacked and MD5 sums checked
+package ‘S7’ successfully unpacked and MD5 sums checked
+package ‘scales’ successfully unpacked and MD5 sums checked
+package ‘gargle’ successfully unpacked and MD5 sums checked
+package ‘uuid’ successfully unpacked and MD5 sums checked
+package ‘curl’ successfully unpacked and MD5 sums checked
+package ‘ids’ successfully unpacked and MD5 sums checked
+package ‘rematch2’ successfully unpacked and MD5 sums checked
+package ‘mime’ successfully unpacked and MD5 sums checked
+package ‘openssl’ successfully unpacked and MD5 sums checked
+package ‘timechange’ successfully unpacked and MD5 sums checked
+package ‘systemfonts’ successfully unpacked and MD5 sums checked
+package ‘textshaping’ successfully unpacked and MD5 sums checked
+package ‘clipr’ successfully unpacked and MD5 sums checked
+package ‘vroom’ successfully unpacked and MD5 sums checked
+package ‘tzdb’ successfully unpacked and MD5 sums checked
+package ‘callr’ successfully unpacked and MD5 sums checked
+package ‘fs’ successfully unpacked and MD5 sums checked
+package ‘knitr’ successfully unpacked and MD5 sums checked
+package ‘rmarkdown’ successfully unpacked and MD5 sums checked
+package ‘selectr’ successfully unpacked and MD5 sums checked
+package ‘broom’ successfully unpacked and MD5 sums checked
+package ‘conflicted’ successfully unpacked and MD5 sums checked
+package ‘dbplyr’ successfully unpacked and MD5 sums checked
+package ‘dplyr’ successfully unpacked and MD5 sums checked
+package ‘dtplyr’ successfully unpacked and MD5 sums checked
+package ‘forcats’ successfully unpacked and MD5 sums checked
+package ‘ggplot2’ successfully unpacked and MD5 sums checked
+package ‘googledrive’ successfully unpacked and MD5 sums checked
+package ‘googlesheets4’ successfully unpacked and MD5 sums checked
+package ‘haven’ successfully unpacked and MD5 sums checked
+package ‘httr’ successfully unpacked and MD5 sums checked
+package ‘jsonlite’ successfully unpacked and MD5 sums checked
+package ‘lubridate’ successfully unpacked and MD5 sums checked
+package ‘modelr’ successfully unpacked and MD5 sums checked
+package ‘purrr’ successfully unpacked and MD5 sums checked
+package ‘ragg’ successfully unpacked and MD5 sums checked
+package ‘readr’ successfully unpacked and MD5 sums checked
+package ‘reprex’ successfully unpacked and MD5 sums checked
+package ‘rstudioapi’ successfully unpacked and MD5 sums checked
+package ‘rvest’ successfully unpacked and MD5 sums checked
+package ‘stringr’ successfully unpacked and MD5 sums checked
+package ‘tidyr’ successfully unpacked and MD5 sums checked
+package ‘xml2’ successfully unpacked and MD5 sums checked
+package ‘tidyverse’ successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+        C:\Users\UOD Student\AppData\Local\Temp\RtmpyAJExI\downloaded_packages
+Warning messages:
+1: In download.file(urls, destfiles, "libcurl", mode = "wb", ...) :
+  URL 'https://cran.nyuad.nyu.edu/bin/windows/contrib/4.5/stringi_1.8.7.zip': status was 'Failure when receiving data from the peer'
+2: In download.file(urls, destfiles, "libcurl", mode = "wb", ...) :
+  some files were not downloaded
+> library(tidyverse)
+Error: package or namespace load failed for ‘tidyverse’:
+ .onAttach failed in attachNamespace() for 'tidyverse', details:
+  call: NULL
+  error: package or namespace load failed for ‘stringr’ in loadNamespace(i, c(lib.loc, .libPaths()), versionCheck = vI[[i]]):
+ there is no package called ‘stringi’
+> library(tidyverse)
+> mpg_data <- read.csv("C:\\Users\\UOD Student\\Downloads\\mpg_sample.csv")
+> ggplot(data = mpg_data) + 
++   geom_point(mapping = aes(x = displ, y = hwy))
+> # Scatterplot with color based on class
+> ggplot(data = mpg_data) + 
++   geom_point(mapping = aes(x = displ, y = hwy, color = class))
+> # Facet the plot by class
+> ggplot(data = mpg_data) + 
++   geom_point(mapping = aes(x = displ, y = hwy)) + 
++   facet_wrap(~ class, nrow = 2)
+> # Save the last plot
+> ggsave("my_mpg_plot.png")
+Saving 6.53 x 6.52 in image
+> # Create a bar chart
+> ggplot(data = mpg_data) + 
++   geom_bar(mapping = aes(x = class))
+> # Create a boxplot
+> ggplot(data = mpg_data) + 
++   geom_boxplot(mapping = aes(x = class, y = hwy))
+> 
